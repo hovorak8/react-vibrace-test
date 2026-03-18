@@ -1,0 +1,145 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f2f2f5;
+  color: #111;
+}
+
+#root {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.app {
+  width: min(420px, 90vw);
+}
+
+.card {
+  border: 2px solid #111;
+  border-radius: 1.2rem;
+  padding: 1.6rem;
+  background: #fff;
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.12);
+}
+
+.title {
+  font-size: 2rem;
+  margin: 0 0 1.5rem;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.panel {
+  border: 1px solid rgba(0, 0, 0, 0.16);
+  border-radius: 1rem;
+  padding: 1.2rem 1.4rem;
+  margin-bottom: 1.5rem;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.panelTitle {
+  margin: 0 0 1rem;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.selectWrapper {
+  display: flex;
+  justify-content: center;
+}
+
+select {
+  width: 100%;
+  max-width: 260px;
+  padding: 0.75rem 1rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  background: #fff;
+  font-size: 1rem;
+  appearance: none;
+  outline: none;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.06);
+}
+
+.toggles {
+  display: grid;
+  gap: 1rem;
+  justify-items: center;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  max-width: 260px;
+  justify-content: space-between;
+  font-size: 1rem;
+}
+
+.toggle {
+  position: relative;
+}
+
+.toggleControl {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 56px;
+  height: 32px;
+}
+
+.toggle input {
+  position: absolute;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+
+.toggleSwitch {
+  width: 56px;
+  height: 32px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.2);
+  position: relative;
+  cursor: pointer;
+  transition: background 160ms ease;
+}
+
+.toggleSwitch::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 26px;
+  height: 26px;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+  transition: transform 160ms ease;
+}
+
+.toggle input:checked + .toggleSwitch {
+  background: #111;
+}
+
+.toggle input:checked + .toggleSwitch::after {
+  transform: translateX(24px);
+}
+
+.imageWrapper {
+  text-align: center;
+  margin-top: 0.25rem;
+}
+
+.imageWrapper img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(0, 0, 0, 0.14);
+}
